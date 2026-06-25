@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LionIX LLP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>TechNova Enterprise</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Poppins', sans-serif;
+
+
+            }
+
+            body {
+                background: #f4f7ff;
+                color: #111827;
+                line-height: 1.6;
+            }
+
+            html {
+                scroll-behavior: smooth;
+            }
+
+
+
+            nav {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 20px 8%;
+                background: white;
+                position: sticky;
+                top: 0;
+                z-index: 1000;
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            }
+
+            nav h1 {
+                color: #4f46e5;
+                font-size: 32px;
+            }
+
+            nav ul {
+                display: flex;
+                gap: 25px;
+                list-style: none;
+            }
+
+            nav ul li a {
+                text-decoration: none;
+                color: #111827;
+                font-weight: 500;
+            }
+
+            nav ul li a:hover {
+                color: #4f46e5;
+            }
+
+            .nav-buttons button {
+                padding: 10px 18px;
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                background: #4f46e5;
+                color: white;
+                margin-left: 10px;
+            }
+
+
+
+            .hero {
+                min-height: 90vh;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 60px 8%;
+                gap: 40px;
+                background: linear-gradient(to right, #eef2ff, #f9fbff);
+            }
+
+            .hero-text h2 {
+                font-size: 58px;
+                margin-bottom: 20px;
+                line-height: 1.2;
+            }
+
+            .hero-text span {
+                color: #4f46e5;
+            }
+
+            .hero-text p {
+                margin-bottom: 25px;
+                font-size: 18px;
+                color: #4b5563;
+            }
+
+            .hero-text button {
+                padding: 14px 28px;
+                border: none;
+                border-radius: 8px;
+                background: #4f46e5;
+                color: white;
+                font-size: 16px;
+                cursor: pointer;
+            }
+
+            .hero img {
+                width: 550px;
+                border-radius: 20px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            }
+
+
+
+            .intro {
+                padding: 80px 8%;
+                text-align: center;
+                background: white;
+            }
+
+            .intro h2 {
+                font-size: 42px;
+                margin-bottom: 20px;
+            }
+
+            .intro p {
+                max-width: 900px;
+                margin: auto;
+                color: #6b7280;
+            }
+
+
+
+            .services {
+                padding: 80px 8%;
+
+            }
+
+
+            .title {
+                text-align: center;
+                margin-bottom: 50px;
+                color: royalblue;
+            }
+
+            .title h2 {
+                font-size: 40px;
+                margin-bottom: 10px;
+            }
+
+            .card-container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 25px;
+            }
+
+            .card {
+                background: white;
+                padding: 35px;
+                border-radius: 20px;
+                transition: 0.3s;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            }
+
+            .card:hover {
+                transform: translateY(-10px);
+            }
+
+            .card h3 {
+                margin-bottom: 15px;
+                color: #4f46e5;
+            }
+
+
+
+            .dashboard-preview {
+                padding: 80px 8%;
+                background: white;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 40px;
+            }
+
+            .dashboard-preview img {
+                width: 550px;
+                border-radius: 20px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            }
+
+            .dashboard-text h2 {
+                font-size: 40px;
+                margin-bottom: 20px;
+            }
+
+            .dashboard-text ul {
+                margin-top: 20px;
+                padding-left: 20px;
+            }
+
+            .dashboard-text ul li {
+                margin-bottom: 10px;
+            }
+
+
+
+            .careers {
+                padding: 80px 8%;
+                background-color: darkblue;
+                color: royalblue;
+
+            }
+
+            .jobs {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 25px;
+            }
+
+            .job-card {
+                background: white;
+                padding: 30px;
+                border-radius: 20px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            }
+
+            .job-card h3 {
+                margin-bottom: 10px;
+            }
+
+            .job-card button {
+                margin-top: 15px;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 8px;
+                background: #4f46e5;
+                color: white;
+                cursor: pointer;
+            }
+
+
+
+            .blogs {
+                padding: 80px 8%;
+                background: white;
+            }
+
+
+
+            .about {
+                padding: 80px 8%;
+                text-align: center;
+            }
+
+
+
+            .locations {
+                padding: 80px 8%;
+                background-color: darkblue;
+                color: royalblue;
+
+
+            }
+
+
+
+            .contact {
+                padding: 80px 8%;
+            }
+
+            .contact-container {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+
+            .contact-form {
+                background: white;
+                padding: 40px;
+                border-radius: 20px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            }
+
+            .contact-form input,
+            .contact-form textarea {
+                width: 100%;
+                padding: 14px;
+                margin-top: 15px;
+                border: 1px solid #ddd;
+                border-radius: 8px;
+            }
+
+            .contact-form button {
+                margin-top: 20px;
+                width: 100%;
+                padding: 14px;
+                border: none;
+                border-radius: 8px;
+                background: #4f46e5;
+                color: white;
+                cursor: pointer;
+            }
+
+            .login-section {
+                padding: 80px 8%;
+                background: white;
+            }
+
+            .login-container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 30px;
+            }
+
+            .login-box {
+                background: #f8f9ff;
+                padding: 35px;
+                border-radius: 20px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            }
+
+            .login-box h3 {
+                margin-bottom: 20px;
+                color: #4f46e5;
+            }
+
+            .login-box input {
+                width: 100%;
+                padding: 14px;
+                margin-top: 15px;
+                border-radius: 8px;
+                border: 1px solid #ddd;
+            }
+
+            .login-box button {
+                width: 100%;
+                margin-top: 20px;
+                padding: 14px;
+                border: none;
+                border-radius: 8px;
+                background: #4f46e5;
+                color: white;
+                cursor: pointer;
+            }
+
+
+            .support {
+                padding: 80px 8%;
+                background: #111827;
+                color: white;
+                text-align: center;
+            }
+
+            .support-boxes {
+                margin-top: 40px;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 25px;
+            }
+
+            .support-card {
+                background: #1f2937;
+                padding: 30px;
+                border-radius: 20px;
+            }
+
+
+
+            footer {
+                background: #0f172a;
+                color: white;
+                padding: 50px 8%;
+            }
+
+            .footer-container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 30px;
+            }
+
+            footer ul {
+                list-style: none;
+                margin-top: 15px;
+            }
+
+            footer ul li {
+                margin-bottom: 10px;
+            }
+
+            footer ul li a {
+                color: #d1d5db;
+                text-decoration: none;
+            }
+
+            .copyright {
+                text-align: center;
+                margin-top: 40px;
+                border-top: 1px solid #374151;
+                padding-top: 20px;
+            }
+
+
+
+            @media(max-width:900px) {
+
+                nav {
+                    flex-direction: column;
+                    gap: 20px;
+                }
+
+                nav ul {
+                    flex-wrap: wrap;
+                    justify-content: center;
+                }
+
+                .hero {
+                    flex-direction: column;
+                    text-align: center;
+                }
+
+                .hero img,
+                .dashboard-preview img {
+                    width: 100%;
+                }
+
+                .dashboard-preview {
+                    flex-direction: column;
+                }
+
+                .contact-container {
+                    grid-template-columns: 1fr;
+                }
+
+                .hero-text h2 {
+                    font-size: 42px;
+                }
+
+            }
+
+            .hero {
+                min-height: 90vh;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 60px 8%;
+                gap: 40px;
+                overflow: hidden;
+                position: relative;
+
+                background: linear-gradient(-45deg,
+                        #4f46e5,
+                        #7c3aed,
+                        #2563eb,
+                        #06b6d4);
+
+                background-size: 400% 400%;
+
+                animation: gradientBG 12s ease infinite;
+            }
+
+            @keyframes gradientBG {
+
+                0% {
+                    background-position: 0% 50%;
+                }
+
+                50% {
+                    background-position: 100% 50%;
+                }
+
+                100% {
+                    background-position: 0% 50%;
+                }
+
+            }
+
+            .hero::before,
+            .hero::after {
+                content: '';
+                position: absolute;
+                border-radius: 50%;
+                background: rgba(255, 255, 255, 0.15);
+                animation: floatCircle 8s infinite ease-in-out;
+            }
+
+            .hero::before {
+                width: 300px;
+                height: 300px;
+                top: -100px;
+                left: -100px;
+            }
+
+            .hero::after {
+                width: 250px;
+                height: 250px;
+                bottom: -100px;
+                right: -80px;
+            }
+
+            @keyframes floatCircle {
+
+                0% {
+                    transform: translateY(0px);
+                }
+
+                50% {
+                    transform: translateY(30px);
+                }
+
+                100% {
+                    transform: translateY(0px);
+                }
+
+            }
+
+            .hero-text h2,
+            .hero-text p {
+                color: white;
+            }
+
+            .hero-text {
+                background: rgba(255, 255, 255, 0.1);
+                padding: 40px;
+                border-radius: 20px;
+                backdrop-filter: blur(10px);
+            }
+
+
+            body {
+                perspective: 1200px;
+                overflow-x: hidden;
+            }
+
+
+            nav {
+                transition: 0.4s;
+                backdrop-filter: blur(15px);
+            }
+
+            nav:hover {
+                transform: translateY(2px);
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            }
+
+
+
+            .hero {
+                transform-style: preserve-3d;
+            }
+
+            .hero-text {
+                animation: floatBox 4s ease-in-out infinite;
+                box-shadow:
+                    0 15px 35px rgba(0, 0, 0, 0.25),
+                    inset 0 0 20px rgba(255, 255, 255, 0.1);
+            }
+
+            .hero img {
+                transition: 0.5s;
+                transform-style: preserve-3d;
+            }
+
+            .hero img:hover {
+                transform:
+                    rotateY(-10deg) rotateX(5deg) scale(1.05);
+            }
+
+
+            @keyframes floatBox {
+                0% {
+                    transform: translateY(0px);
+                }
+
+                50% {
+                    transform: translateY(-15px);
+                }
+
+                100% {
+                    transform: translateY(0px);
+                }
+            }
+
+
+
+            .card {
+                position: relative;
+                overflow: hidden;
+                transition: 0.5s;
+                transform-style: preserve-3d;
+                border: 1px solid rgba(255, 255, 255, 0.15);
+            }
+
+            .card::before {
+                content: '';
+                position: absolute;
+                top: -100%;
+                left: -100%;
+                width: 200%;
+                height: 200%;
+                background: linear-gradient(45deg,
+                        transparent,
+                        rgba(255, 255, 255, 0.15),
+                        transparent);
+                transform: rotate(25deg);
+                transition: 0.7s;
+            }
+
+            .card:hover::before {
+                top: 100%;
+                left: 100%;
+            }
+
+            .card:hover {
+                transform:
+                    rotateY(10deg) rotateX(10deg) translateY(-15px) scale(1.03);
+
+                box-shadow:
+                    0 20px 40px rgba(79, 70, 229, 0.25);
+            }
+
+
+            .card h2 {
+                transition: 0.5s;
+            }
+
+            .card:hover h2 {
+                transform: scale(1.3) rotate(10deg);
+            }
+
+            button {
+                position: relative;
+                overflow: hidden;
+                transition: 0.4s;
+            }
+
+            button::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: -100%;
+                width: 100%;
+                height: 100%;
+                background: rgba(255, 255, 255, 0.25);
+                transition: 0.5s;
+            }
+
+            button:hover::before {
+                left: 100%;
+            }
+
+            button:hover {
+                transform:
+                    translateY(-5px) scale(1.05);
+
+                box-shadow:
+                    0 15px 30px rgba(79, 70, 229, 0.4);
+            }
+
+
+
+            .dashboard-preview img {
+                transition: 0.5s;
+            }
+
+            .dashboard-preview img:hover {
+                transform:
+                    rotateY(-12deg) scale(1.04);
+
+                box-shadow:
+                    0 25px 45px rgba(0, 0, 0, 0.25);
+            }
+
+
+
+            .job-card {
+                transition: 0.5s;
+                transform-style: preserve-3d;
+            }
+
+            .job-card:hover {
+                transform:
+                    translateY(-15px) rotateX(8deg);
+
+                box-shadow:
+                    0 20px 40px rgba(0, 0, 0, 0.2);
+            }
+
+
+            .contact-form {
+                transition: 0.5s;
+            }
+
+            .contact-form:hover {
+                transform: scale(1.02);
+
+                box-shadow:
+                    0 20px 45px rgba(79, 70, 229, 0.2);
+            }
+
+
+            .contact-form input,
+            .contact-form textarea {
+                transition: 0.3s;
+            }
+
+            .contact-form input:focus,
+            .contact-form textarea:focus {
+                border-color: #4f46e5;
+                transform: scale(1.02);
+
+                box-shadow:
+                    0 0 15px rgba(79, 70, 229, 0.25);
+
+                outline: none;
+            }
+
+
+
+            .services,
+            .careers,
+            .blogs,
+            .about,
+            .locations,
+            .contact {
+                animation: fadeUp 1s ease;
+            }
+
+            @keyframes fadeUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(50px);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0px);
+                }
+            }
+
+
+
+            .title h2 {
+                position: relative;
+                display: inline-block;
+            }
+
+            .title h2::after {
+                content: '';
+                position: absolute;
+                left: 0;
+                bottom: -8px;
+                width: 0%;
+                height: 4px;
+                background: linear-gradient(to right, #4f46e5, #06b6d4);
+                transition: 0.5s;
+                border-radius: 10px;
+            }
+
+            .title h2:hover::after {
+                width: 100%;
+            }
+
+
+
+            ::-webkit-scrollbar {
+                width: 10px;
+            }
+
+            ::-webkit-scrollbar-track {
+                background: #e5e7eb;
+            }
+
+            ::-webkit-scrollbar-thumb {
+                background: linear-gradient(#4f46e5, #06b6d4);
+                border-radius: 20px;
+            }
+        </style>
+    </head>
+
+    <body>
+
+
+
+        <nav>
+            <h1>LionIX LLP</h1>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#careers">Careers</a></li>
+                <li><a href="#blogs">Blogs</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#locations">Locations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+
+                <section>
+                    <a href="Login-page.html"> <button>Employee Login</button></a>
+
+                    <a href="Emplotyer-login.html"><button>Employer Login</button></a>
+                    <a href="Guest.login.html"> <button>Guest</button></a>
+
+                </section>
+            </div>
+        </nav>
+
+
+
+        <section class="hero" id="home">
+
+            <div class="hero-text">
+                <h2>
+                    Manage. Track. Grow.<br>
+                    All in <span>One Platform</span>
+                </h2>
+
+                <p>
+                    Complete ERP, Payroll, Attendance, Inventory and Employee
+                    Management Solution for modern enterprises.
+                </p>
+
+                <button>Get Started</button>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1200&auto=format&fit=crop"
+                alt="dashboard">
+
+        </section>
+
+
+
+        <section class="intro">
+            <h2>We Are LionIX LLP</h2>
+
+            <p>
+                LionIX LLP helps businesses manage employees, payroll,
+                inventory, meetings, approvals, support tickets and enterprise
+                operations from a single dashboard.
+            </p>
+        </section>
+
+
+        <section class="services" id="services">
+
+            <div class="title">
+                <h2>Our Services</h2>
+                <p>Enterprise level management solutions</p>
+            </div>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h2>📊</h2>
+                    <a class=" text-decoration-none" href="ERP-managment.html">
+                        <h3>ERP Management</h3>
+                    </a>
+
+                    <p>Manage company operations in one platform.</p>
+                </div>
+
+                <div class="card">
+                    <h2>💰</h2>
+                    <a class="text-decoration-none" href="payroll.html">
+                        <h3>Payroll</h3>
+                    </a>
+
+                    <p>Automated payroll and salary management.</p>
+                </div>
+
+                <div class="card">
+                    <h2>🕒</h2>
+                    <a class="text-decoration-none" href="Attendence.html">
+                        <h3>Attendance</h3>
+                    </a>
+                    <p>Track employee attendance in real time.</p>
+                </div>
+
+                <div class="card">
+                    <h2>📦</h2>
+                    <a class="text-decoration-none" href="Inventory.html">
+                        <h3>Inventory</h3>
+                    </a>
+                    <p>Monitor products and stock management.</p>
+                </div>
+
+                <div class="card">
+                    <h2>🎫</h2>
+                    <a class="text-decoration-none" href="Super-ticktes.html">
+                        <h3>Support Tickets</h3>
+                    </a>
+                    <p>Raise and resolve support requests.</p>
+                </div>
+
+                <div class="card">
+                    <h2>👨‍💼</h2>
+                    <a class="text-decoration-none" href="HR-managment.html">
+                        <h3>HR Management</h3>
+                    </a>
+                    <p>Employee records and HR solutions.</p>
+                </div>
+                <div class="card">
+                    <h2>🤖</h2>
+                    <a class="text-decoration-none" href="Chatbot.html">
+                        <h3>Chat Bot</h3>
+                    </a>
+                    <p>Employee records and HR solutions.</p>
+                </div>
+                <div class="card">
+                    <h2>📞</h2>
+                    <a class="text-decoration-none" href="Call-support.html">
+                        <h3>Call Support</h3>
+                    </a>
+                    <p>Employee records and HR solutions.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="dashboard-preview">
+
+            <div class="dashboard-text">
+                <h2>Powerful Dashboards</h2>
+
+                <p>
+                    Monitor company operations with analytics and reports.
+                </p>
+
+                <ul>
+                    <li>Employee Dashboard</li>
+                    <li>Employer Dashboard</li>
+                    <li>Role Based Access</li>
+                    <li>ERP Management</li>
+                    <li>Meeting Integrations</li>
+                </ul>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop"
+                alt="dashboard">
+
+        </section>
+
+
+
+        <section class="careers" id="careers">
+
+            <div class="title">
+                <h2>Careers</h2>
+                <p>Join our growing team</p>
+            </div>
+
+            <div class="jobs">
+
+                <div class="job-card">
+
+                    <h3>Frontend Developer</h3>
+                    </a>
+                    <p>React Developer Position</p>
+                    <a class="text-decoration-none" href="Java-indetail.html"><button>Apply Now</button></a>
+                </div>
+
+                <div class="job-card">
+
+                    <h3>Java Backend Developer</h3>
+                    </a>
+                    <p>Spring Boot Developer</p>
+
+                    <a class="text-decoration-none" href="indetail-backend.html"><button>Apply Now</button></a>
+                </div>
+
+                <div class="job-card">
+                    <a class="text-decoration-none" href="UI/designer.html">
+                        <h3>UI/UX Designer</h3>
+                    </a>
+                    <p>Design enterprise dashboards and interfaces.</p>
+                    <a class="text-decoration-none" href="UI/designer.html"><button>Apply Now</button></a>
+                </div>
+
+            </div>
+
+        </section>
+        <section class="blogs" id="blogs">
+
+            <div class="title">
+                <h2>Latest Blogs</h2>
+                <p>Technology and enterprise updates</p>
+            </div>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <a class="text-decoration-none" href="react-compent.html">
+                        <h3>React Dashboard Design</h3>
+                    </a>
+                    <p>Learn to build enterprise dashboards.</p>
+                </div>
+
+                <div class="card">
+                    <a class="text-decoration-none" href="Erp-System.html">
+                        <h3>ERP Systems</h3>
+                    </a>
+                    <p>Benefits of modern ERP platforms.</p>
+                </div>
+
+                <div class="card">
+                    <a class="text-decoration-none" href="Cloud-payroll.html">
+                        <h3>Cloud Payroll</h3>
+                    </a>
+                    <p>How payroll automation improves efficiency.</p>
+                </div>
+            </div>
+        </section>
+        <section class="about" id="about">
+
+            <div class="title">
+                <h2>About Us</h2>
+            </div>
+
+            <p>
+                LionIX LLP is an enterprise software company focused on ERP,
+                payroll, employee management and cloud business operations.
+                LionIX LLP is a software company that develops modern digital solutions and enterprise applications for
+                businesses. It focuses on building scalable software systems, ERP platforms, and automation tools to
+                improve business efficiency. The company delivers reliable and user-friendly software products for
+                real-world business needs.
+            </p>
+
+        </section>
+
+        <section class="locations" id="locations">
+
+            <div class="title">
+                <h2>Our Locations</h2>
+                <p>Serving across multiple cities</p>
+            </div>
+
+            <div class="location card-container">
+
+                <div class="card">
+                    <a class="text-decoration-none" href="Hyderbad-location.html">
+                        <h3>Hyderabad</h3>
+                    </a>
+                    <p>Main Development Center</p>
+                </div>
+
+                <div class="card">
+                    <a class="text-decoration-none" href="Banglore.html">
+                        <h3>Bangalore</h3>
+                    </a>
+                    <p>Main Office</p>
+                </div>
+
+                <div class="card">
+                    <a class="text-decoration-none" href="Chennai.location.html">
+                        <h3>Chennai</h3>
+                    </a>
+                    <p>Support and Services</p>
+                </div>
+            </div>
+
+        </section>
+        <section class="contact" id="contact">
+
+            <div class="title">
+                <h2>Get In Touch</h2>
+                <p>Contact our support team</p>
+            </div>
+
+            <div class="contact-container">
+
+                <div class="contact-form">
+
+                    <h3>Send Message</h3>
+
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your Email">
+                    <textarea rows="6" placeholder="Your Message"></textarea>
+
+                    <button>Send Message</button>
+                </div>
+
+                <div>
+
+                    <h3>Contact Information</h3>
+
+                    <br>
+
+                    <p><strong>Email:</strong> support@LionIX LLP.com</p>
+                    <p><strong>Phone:</strong> +91 23 456 7890</p>
+                    <p><strong>Address:</strong> Bangalore , India</p>
+
+                </div>
+
+            </div>
+
+        </section>
+    </body>
+
+    </html>
